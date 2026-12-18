@@ -12,3 +12,5 @@ Consideraciones tecnicas:
 - Mediante el uso de coordenadas se entreno un randomforestclassifier para la asignación de distancias relativas de coordenadas x-min(x) y y-min(y) para la asignación de gestos
 - Se considero de igual manera un pequeño temporizador para poder asignar elementos a los calculos
 - El temporizador considera que se mantenga algún elemento identificado para que posterior a 0.8s de mantenerlo se le asigne a la interfaz de calculo.
+
+Video demostracion: https://www.youtube.com/watch?v=r0gMxsvLmNI
